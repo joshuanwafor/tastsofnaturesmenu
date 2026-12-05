@@ -81,6 +81,12 @@ export const walkInMenu: MenuSection[] = [
     title: 'Dessert',
     items: [
       { name: 'Fruity Parfait', price: 20000, description: 'Creamy yogurt, fresh seasonal fruit & crunchy granola.' },
+      {
+        name: 'Spiced Apple & Mint Cream Cake',
+        price: 20000,
+        description:
+          'Soft cake layered with silky cream, served with cinnamon-spiced apple compote & fresh mint. Available with a sweet red wine infusion on request.',
+      },
     ],
   },
 ];
