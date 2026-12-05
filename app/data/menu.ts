@@ -22,16 +22,13 @@ export const SIGNATURE_DINING = {
   guestsPerPackage: 2,
 };
 
-// The chef's special dish, on both the walk-in menu and the Signature Dining mains.
-const NATURES_SPECIAL_DESCRIPTION = 'A sixteen-ingredient signature basmati rice, served with chicken.';
-
 export const signatureCourses: Record<'starters' | 'mains' | 'desserts', CourseOption[]> = {
   starters: [
     { name: 'Savory Gold', description: 'Roasted plantain, seasoned beef, cheese & herbs.' },
     { name: 'Velvety Crisps & Yogurt Dip', description: 'House-seasoned crisps with creamy herb yogurt dip.' },
   ],
   mains: [
-    { name: "Nature's Special", description: `Chef's special. ${NATURES_SPECIAL_DESCRIPTION}` },
+    { name: 'Rice 16', description: 'A sixteen-ingredient special signature basmati rice, served with chicken.' },
     { name: 'Velvety Ribeye & Mash', description: 'Ribeye, creamy mash, seasonal vegetables & house jus.' },
     { name: 'Honey-Glazed Salmon', description: 'Glazed salmon, velvety mash & seasonal vegetables.' },
     { name: 'The Artisan Chop', description: 'Grilled lamb chop, creamy mash, seasonal vegetables & mint jus.' },
@@ -77,7 +74,7 @@ export const walkInMenu: MenuSection[] = [
       { name: 'Grilled Beef & Mash', price: 40000, description: 'Grilled beef, creamy mashed potatoes, seasonal vegetables & pepper sauce.' },
       { name: 'Char-Grilled Fish', price: 40000, description: 'Char-grilled fish, herb potatoes, seasonal vegetables & lemon cream sauce.' },
       { name: 'Creamy Ember Harvest', price: 45000, description: 'Fire-seared beef, golden potatoes, garden peppers & creamy house sauce.' },
-      { name: "Nature's Special", price: 70000, note: "Chef's special", description: NATURES_SPECIAL_DESCRIPTION },
+      { name: "Nature's Special", price: 70000, note: "Chef's special" },
     ],
   },
   {
