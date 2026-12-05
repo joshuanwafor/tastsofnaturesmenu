@@ -123,6 +123,7 @@ export const beverageCollection: MenuSection[] = [
     title: 'Beer',
     items: [
       { name: 'Bature Founders Pale Ale', price: 5500 },
+      { name: 'Bature Shakara', price: 5500 },
       { name: 'Bature Black Gold Stout', price: 6000 },
     ],
   },
